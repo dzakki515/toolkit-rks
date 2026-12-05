@@ -94,4 +94,3 @@ def hitung_hash_berkas(nama_berkas):
 
 if __name__ == "__main__":
     main()
-# Fitur cek integritas berkas SHA-256 selesai diuji
